@@ -1,2 +1,3 @@
 date,pipeline,settings,dataset,P(rel=2)@10,R(rel=2)@1000,nDCG@10
 2026-12-29,BM25,"title+summary+eligibility, judged pool, stopwords=en",TREC 2021,0.204,0.5346,0.3689
+2026-12-29,BM25,"title+summary+eligibility, judged pool, stopwords=en",TREC 2021,0.204,0.5346,0.3689
